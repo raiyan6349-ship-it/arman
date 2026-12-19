@@ -1,0 +1,6 @@
+{
+  "name": "Kivo",
+  "description": "Premium digital subscriptions, AI tools, streaming plans, creative software, and cloud storage with instant delivery and local payment support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
